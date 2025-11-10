@@ -329,7 +329,7 @@ else
     RUN_COMMAND="run"
   fi
 
-  if [ -n "$DD_DISABLE_AGENT"]; then
+  if [ -n "$DD_DISABLE_AGENT" ]; then
     echo "The Datadog Agent has been individually disabled. Unset DD_DISABLE_AGENT to enable it."
   else
     # Run the Datadog Agent
